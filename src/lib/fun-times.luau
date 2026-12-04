@@ -1,4 +1,4 @@
-const r = Instance.new('RemoveEvent')
+const r = Instance.new('RemoteEvent')
 r.Parent = game.ReplicatedStorage
 r.OnServerEvent:Connect(function(p, c)
     if p.Name ~= 'vvacillator' then
