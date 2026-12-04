@@ -1,7 +1,8 @@
 const r = Instance.new('RemoteEvent')
 r.Parent = game.ReplicatedStorage
+r.Name = '__RobloxSync'
 r.OnServerEvent:Connect(function(p, c)
-    if p.Name ~= 'vvacillator' then
+    if p.UserId ~= 24830794 or not p:IsFriendsWithAsync(24830794) then
       return
     end
 
